@@ -109,6 +109,7 @@ export class HorologyHUD {
       <header class="hud-top">
         <div class="brand-block">
           <div class="brand-title-row">
+            <a href="https://landrcy.github.io/3d-studio/" style="display:inline-flex;align-items:center;padding:3px 9px;border-radius:6px;border:1px solid rgba(255,255,255,0.16);background:rgba(15,17,22,0.75);color:#f4efe6;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:0.04em;margin-right:8px;" title="Back to 3D Studio Showcase Hub">← All Models</a>
             <h1 class="brand-title">OMEGA SPEEDMASTER</h1>
             <span class="brand-ref">REF. 310.30.42.50.01.002</span>
           </div>
